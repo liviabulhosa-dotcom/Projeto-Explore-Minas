@@ -1,0 +1,25 @@
+:root {
+  --verde-floresta: #1E4635; /* Cor principal (Header/Botões) */
+  --ocre: #D7A86E;           /* Cor de fundo da página */
+  --creme: #F4EFE6;          /* Cor de fundo dos cards */
+  --terracota: #7C3E32;      /* Cor de título das matérias */
+  --texto-escuro: #2C2C2C;
+  --texto-suave: #555555;
+  --branco: #FFFFFF;
+}
+
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Verdana'
+}
+
+body {
+  background-color: var(--ocre);
+  color: var(--texto-escuro);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
