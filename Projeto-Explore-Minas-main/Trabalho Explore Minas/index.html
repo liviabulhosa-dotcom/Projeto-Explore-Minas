@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+ <!-- CABECALHO -->
+  <header>
+  <img src="Imagens/LogoExploreMinas.jpg" alt="logo">
+  <h1>Explore Minas</h1>
+  <p>Seu Guia para descobrir Minas Gerais</p>
+  </header>
+
+<!-- PESQUISA E CATEGORIAS -->
+<section class="filtros">
+    <input type="text" id="busca" placeholder="Pesquisar destinos, cidades ou passeios...">
+
+<nav>
+      <button class="active">Todas</button>
+      <button>Cidades Históricas</button>
+      <button>Gastronomia</button>
+      <button>Natureza e Aventura</button>
+      <button>Roteiros</button>
+    </nav>
+  </section>
+
+
+<!-- CONTEUDO PRINCIPAL (CARDS) -->
+<main id="cards"></main>
+
+<dialog id="modal">
+    <button id="fecharModal">X</button>
+    <img id="modalImg" src="" alt="">
+    <div class="modal-texto">
+      <span id="modalCat" class="tag"></span>
+      <h2 id="modalTitulo"></h2>
+      <p id="modalTexto"></p>
+      <h4>Dicas do Roteiro:</h4>
+      <ul id="modalDicas"></ul>
+    </div>
+  </dialog>
+
+
+ <!-- RODAPE -->
+  <footer>
+    <p><strong>Explore Minas</strong>Turismo e Natureza</p>
+     <p>
+            Nos Acompanhe em:
+            <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer">Whatszapp</a> and 
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </p>
+  </footer>
+
+<script src="programacao.js"></script>
+</body>
+</html>
+

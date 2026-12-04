@@ -1,0 +1,187 @@
+/* Cola */
+
+verde-floresta: #1E4635; /* Cor principal (Header/Botoes) */
+ocre: #D7A86E;           /* Cor de fundo da pagina */
+creme: #F4EFE6;          /* Cor de fundo dos cards */
+terracota: #7C3E32;      /* Cor de titulo das materias */
+texto-escuro: #2C2C2C;
+texto-suave: #555555;
+branco: #FFFFFF;
+
+
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #D7A86E; /* Ocre */
+  color: #2C2C2C;
+}
+
+header, footer {
+  background-color: #1E4635; /* Verde-floresta */
+  color: #F4EFE6; /* Creme */
+  text-align: center;
+  padding: 20px;
+}
+
+.filtros {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+  text-align: center;
+}
+
+#busca {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px 15px;
+  border: 2px solid #1E4635;
+  border-radius: 20px;
+  background-color: #F4EFE6;
+  margin-bottom: 12px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+nav button {
+  background-color: #F4EFE6;
+  color: #1E4635;
+  border: 1px solid #1E4635;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+nav button.active, nav button:hover {
+  background-color: #1E4635;
+  color: #F4EFE6;
+}
+
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #F4EFE6; /* Creme */
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-info {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.tag {
+  background-color: #1E4635;
+  color: #F4EFE6;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 10px;
+  align-self: flex-start;
+  margin-bottom: 8px;
+}
+
+.card h2 {
+  color: #7C3E32; /* Terracota */
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  margin-bottom: 15px;
+  flex: 1;
+}
+
+.card button {
+  background-color: #7C3E32; /* Terracota */
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+dialog {
+  margin: auto;
+  border: none;
+  border-radius: 10px;
+  max-width: 550px;
+  width: 90%;
+  background-color: #F4EFE6;
+}
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+#fecharModal {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #1E4635;
+  color: #F4EFE6;
+  border: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+dialog img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.modal-texto {
+  padding: 20px;
+}
+
+.modal-texto h2 {
+  color: #7C3E32;
+  margin: 10px 0;
+}
+
+.modal-texto h4 {
+  color: #1E4635;
+  margin-top: 15px;
+}
+
+.modal-texto ul {
+  margin-left: 20px;
+  margin-top: 5px;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 14px;
+}
